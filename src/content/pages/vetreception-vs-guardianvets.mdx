@@ -1,0 +1,90 @@
+---
+title: "GuardianVets Alternative: VetReception vs GuardianVets"
+description: "Comparing GuardianVets and VetReception for veterinary call answering: triage protocol, PIMS booking, after-hours coverage and how each is priced."
+pageType: "vs_competitor"
+keyword: "guardianvets alternative"
+schemaType: "Article"
+publishedAt: "2026-12-04"
+updatedAt: "2026-11-25"
+brand: "VetReception"
+faq:
+  - q: "Is VetReception a replacement for GuardianVets?"
+    a: "It can be, but the two are not identical products. GuardianVets is an answering service that passes messages to the practice; VetReception answers, triages against the practice's own written emergency protocol, and writes the booking into the PIMS. If the practice's only requirement is that a human voice answers after hours and a message arrives, GuardianVets meets it. If the requirement is that the overnight call becomes a booked appointment before the front desk opens, that is the specific gap VetReception was built to close."
+  - q: "Does VetReception give clinical advice on calls?"
+    a: "No. VetReception never gives clinical advice. Calls are triaged against the practice's own written emergency protocol, which is the practice's document, not a generic urgency model, and anything clinical is routed to a named person at the practice. That keeps the answering layer on the administrative side of the line. The practice decides who the named person is and when they are contacted, and the protocol is written down before calls are handled so the routing rule is explicit rather than improvised."
+  - q: "How does booking into the PIMS actually work?"
+    a: "When a call ends in an appointment, VetReception writes that booking into the practice management system rather than leaving a message for someone to enter later. The front desk gets a written summary per call instead of a voicemail queue. The write-back depends on the practice's PIMS being one of the supported systems, which include Avimark, Cornerstone, ezyVet, Shepherd and Vetspire. The integrations page lists what is covered, and the PIMS integration page explains what a phone system has to read and write to be useful."
+  - q: "What does VetReception cost, and how does that compare with GuardianVets?"
+    a: "VetReception is priced per practice rather than per call, so the cost does not rise with overnight call volume. The pricing page explains how the tiers are set and the billing page covers invoicing and dunning. GuardianVets' pricing is not public, so this page does not put a figure beside it. A practice comparing the two should ask both vendors for a quote based on its own call volume and hours, since a per-call service and a per-practice service scale differently."
+  - q: "What if our practice management system cannot accept an external booking?"
+    a: "Then the write-back is not available and the comparison changes. A service that only passes messages asks less of the practice's systems: no integration to configure, no write-back to verify, and no dependency on the PIMS being reachable when the call arrives. That is a real advantage for practices running old or locally hosted software. Check the integrations page against the system in use before assuming the booking loop is available, and treat the message-only path as the fallback."
+  - q: "Can we run a trial before committing?"
+    a: "Yes, and a trial answers the remaining questions faster than a comparison table. The useful test is to take last month's after-hours calls and ask what each product would have done with them: how many ended as a booked appointment and how many ended as a message. If most ended as messages, the gap is booking rather than answering. The how practices use it page shows the call types that come through in a normal week, which is a reasonable basis for judging whether the trial is representative."
+---
+
+<span data-studio-release="f0bbe00789c2416ee749d335e277e7acd0eff4895310b023b186d9aa7e3b7111" hidden></span>
+## What each product is for
+
+GuardianVets is a veterinary call answering service: calls reach a person who works from the practice's instructions, and the practice gets the message afterwards. VetReception is a call answering layer that answers, triages and books, then writes the booking back into the practice management system. The difference that matters to a practice running one to six veterinarians with no overnight front desk is where the call ends: in a message queue, or in the schedule.
+
+VetReception answers every call a veterinary practice cannot get to — after hours, during surgery, and at three in the morning — triages it against the practice's own emergency protocol rather than a generic script, books the appointment straight into the PIMS, and leaves the front desk a written summary instead of a voicemail to work through. That is the thesis of this page, and the rest of it tests where the two approaches diverge.
+
+## The feature comparison
+
+| Area | GuardianVets | VetReception |
+| --- | --- | --- |
+| Who or what answers | A person working from practice instructions | An answering layer that follows the practice's own written emergency protocol |
+| Triage basis | Practice instructions given to the service | The practice's own written emergency protocol, not a generic urgency model |
+| Booking | Message passed to the practice to book | Booking written into the PIMS |
+| After-hours coverage | Overnight answering | Answered, including the ones that arrive at 3am |
+| Clinical advice | Not given by the answering service | Never gives clinical advice; clinical questions route to a named person |
+| Front desk handover | Message or voicemail | Written summary per call |
+| Pricing | Not public | Priced per practice; see the pricing page |
+
+## Call answering and triage
+
+A call arriving at 2am is a sorting problem before it is an answering problem. Someone has to decide whether the animal is seen tonight, first thing, or at a routine slot, and that decision has to match what the practice would have decided itself. VetReception triages against the practice's own written emergency protocol, so the sorting rule is the one the practice already uses rather than a generic urgency model applied by whoever is on the line.
+
+The clinical boundary is the part practices ask about first. VetReception never gives clinical advice; anything clinical is routed to a named person at the practice. That keeps the answering layer on the administrative side of the line and leaves the veterinary judgement where it belongs. The [veterinary triage protocol phone](/blog/veterinary-triage-protocol-phone/) page walks through how a protocol is written down and then applied to calls, and [emergency vet call triage](/blog/emergency-vet-call-triage/) covers the emergency end of the same process.
+
+## Booking and the PIMS loop
+
+A message that says "owner called about a limping dog" costs the front desk another call, another conversation and another chance to lose the client. A booking written into the PIMS costs nothing further. VetReception writes the appointment into the practice management system, so the schedule the team opens in the morning already contains the calls that came in overnight.
+
+That write-back is the part that depends on integration rather than on scripting. The [PIMS integration phone system](/blog/pims-integration-phone-system/) page sets out what a phone system has to read and write to be useful, and [VetReception integrations](/works-with-the-software-veterinary-practices-already-run/) lists the systems covered, including [Avimark](/blog/avimark-integration/), [Cornerstone](/blog/cornerstone-practice-management-phone/), [ezyVet](/blog/ezyvet-integration/), [Shepherd](/blog/shepherd-veterinary-software-integration/) and [Vetspire](/blog/vetspire-integration/).
+
+## Where the two overlap
+
+Both products exist because a practice cannot have a receptionist at the desk at three in the morning, and both accept that the practice's own instructions should govern what happens on the call. Both leave the clinical decision with the practice. Both are aimed at the same buyer: the owner or practice manager who is currently carrying the phone, or paying an overnight service, or letting calls ring out.
+
+If the requirement is simply that a human voice answers the phone after hours and a message reaches the practice, both approaches satisfy it. The overlap is real and it is why the choice usually comes down to what happens after the call rather than during it.
+
+## Where GuardianVets wins
+
+GuardianVets is a person on the line, and some clients prefer that. An owner who is frightened and talking quickly may find a human voice easier than any automated system, and a practice that has built its after-hours reputation on a live voice has a reason to keep it.
+
+A service that only passes messages also asks less of the practice's systems. There is no integration to configure, no write-back to verify, and no dependency on the PIMS being reachable at the moment the call arrives. For a practice whose software is old, locally hosted, or locked down by a vendor, that is a genuine advantage rather than a consolation. GuardianVets' pricing is not public, so this page does not compare cost; ask them directly.
+
+## When to choose each
+
+Choose GuardianVets if the practice wants a human voice on every after-hours call, if the PIMS cannot accept an external write-back, or if the current arrangement is working and the only gap is overnight coverage.
+
+Choose VetReception if the recurring problem is the morning after: a queue of messages, callbacks that never happen, and appointments that were never booked because nobody was at the desk. The [after hours vet phone answering](/blog/after-hours-vet-phone-answering/) page covers the overnight case in detail, and [veterinary answering service](/blog/veterinary-answering-service/) covers the general category. If the practice is comparing more than one option, the [VetReception comparison](/compare-vetreception/) page collects the alternatives in one place.
+
+## How pricing works
+
+VetReception is priced per practice rather than per call, so the cost does not move with the volume of overnight calls. The [pricing for veterinary practices](/pricing-for-veterinary-practices/) page explains how the tiers are set, and the [veterinary practices pricing](/vetreception-pricing-billing-loop-dunning-is-chased-read-back-by-stripe-and-floo/) page covers billing, dunning and how invoices are read back. GuardianVets' pricing is not public, so there is no figure to put beside ours here; a practice comparing the two should ask both vendors for a quote against its own call volume.
+
+## What shipped recently
+
+The integration work behind the PIMS loop has been extended: the change titled "Close the loops: week 1, integrated" (swades-ai/studio-os#1917, merged 2026-10-27) closed gaps that earlier comparison pages admitted. In practice that means the write-back path is the shipped one described above rather than a roadmap item, and the front desk summary arrives with the booking rather than separately.
+
+## Compliance and clinical boundaries
+
+The boundary is the same on both sides of this comparison: the answering layer handles administration, and clinical questions go to a named person. VetReception never gives clinical advice. Practices that need to review the paperwork before a trial can start at [VetReception security and compliance](/help/vetreception-security-and-compliance-compliance-soc-2-hipaa-iso-27001-assessment/), which covers the assessment position and data access tiers.
+
+## Getting to a decision
+
+The fastest way to decide is to take last month's after-hours calls and ask what each product would have done with them. Count how many ended as a booked appointment and how many ended as a message. If most ended as messages, the gap is booking, not answering, and that is the gap VetReception was built to close. If most ended as booked appointments and the practice is happy with a human voice, the current arrangement is doing its job.
+
+A trial answers the remaining questions faster than a comparison table. The [how veterinary practices use it](/how-veterinary-practices-use-it/) page shows the call types that come through in a normal week, and [what happened at one veterinary practice](/blog/what-happened-at-one-of-our-veterinary-practices/) is a written account of one practice's first weeks.

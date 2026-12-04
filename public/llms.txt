@@ -12,6 +12,7 @@ VetReception answers every call a veterinary practice cannot get to — after ho
 
 - [AllyDVM Alternative: VetReception vs AllyDVM Compared](https://vetreception.swades.ai/vetreception-vs-allydvm/): Comparing VetReception and AllyDVM for veterinary call handling: triage against the practice's own written emergency protocol, PIMS booking, and what each does.
 - [DialIQ Alternative: VetReception vs DialIQ Compared](https://vetreception.swades.ai/vetreception-vs-dialiq/): Comparing VetReception and DialIQ for veterinary practices: call answering, triage against your own protocol, PIMS booking, and what each does not do.
+- [GuardianVets Alternative: VetReception vs GuardianVets](https://vetreception.swades.ai/vetreception-vs-guardianvets/): Comparing GuardianVets and VetReception for veterinary call answering: triage protocol, PIMS booking, after-hours coverage and how each is priced.
 
 ## Pages
 
