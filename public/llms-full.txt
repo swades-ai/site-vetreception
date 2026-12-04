@@ -13,6 +13,7 @@ VetReception answers every call a veterinary practice cannot get to — after ho
 - [AllyDVM Alternative: VetReception vs AllyDVM Compared](https://vetreception.swades.ai/vetreception-vs-allydvm/): Comparing VetReception and AllyDVM for veterinary call handling: triage against the practice's own written emergency protocol, PIMS booking, and what each does.
 - [DialIQ Alternative: VetReception vs DialIQ Compared](https://vetreception.swades.ai/vetreception-vs-dialiq/): Comparing VetReception and DialIQ for veterinary practices: call answering, triage against your own protocol, PIMS booking, and what each does not do.
 - [GuardianVets Alternative: VetReception vs GuardianVets](https://vetreception.swades.ai/vetreception-vs-guardianvets/): Comparing GuardianVets and VetReception for veterinary call answering: triage protocol, PIMS booking, after-hours coverage and how each is priced.
+- [VetRec Alternative: VetReception vs VetRec Compared](https://vetreception.swades.ai/vetreception-vs-vetrec/): VetRec alternative compared: how VetReception answers, triages against the practice's own written emergency protocol, and books into the PIMS.
 
 ## Pages
 
@@ -54,6 +55,11 @@ AllyDVM and VetReception both sit between a pet owner and the practice's front d
 https://vetreception.swades.ai/vetreception-vs-dialiq/
 
 DialIQ is a call answering service. VetReception is a call answering service built for veterinary practices, and the difference shows up in what happens after the phone is picked up. VetReception answers every call a veterinary practice cannot get to — after hours, during surgery, and at three in the morning — triages it against the practice's own emergency protocol rather than a generic script, books the appointment straight into the PIMS, and leaves the front desk a written summary instead of a voicemail to work through.
+
+## GuardianVets Alternative: VetReception vs GuardianVets
+https://vetreception.swades.ai/vetreception-vs-guardianvets/
+
+GuardianVets is a veterinary call answering service: calls reach a person who works from the practice's instructions, and the practice gets the message afterwards. VetReception is a call answering layer that answers, triages and books, then writes the booking back into the practice management system. The difference that matters to a practice running one to six veterinarians with no overnight front desk is where the call ends: in a message queue, or in the schedule.
 
 ## Veterinary Practices Pricing: How VetReception Is Priced
 https://vetreception.swades.ai/pricing-for-veterinary-practices/
@@ -175,7 +181,7 @@ https://vetreception.swades.ai/the-terms-veterinary-practices-use/
 
 Most veterinary call answering products are sold with the same six words — answer, triage, book, integrate, summarise, escalate — and mean different things by each. Two vendors can both claim "triage" while one applies a generic urgency model and the other reads the practice's own written emergency protocol. Getting the definitions straight first is what makes a demo comparable, and it is what makes a quote comparable.
 
-## GuardianVets Alternative: VetReception vs GuardianVets
-https://vetreception.swades.ai/vetreception-vs-guardianvets/
+## VetRec Alternative: VetReception vs VetRec Compared
+https://vetreception.swades.ai/vetreception-vs-vetrec/
 
-GuardianVets is a veterinary call answering service: calls reach a person who works from the practice's instructions, and the practice gets the message afterwards. VetReception is a call answering layer that answers, triages and books, then writes the booking back into the practice management system. The difference that matters to a practice running one to six veterinarians with no overnight front desk is where the call ends: in a message queue, or in the schedule.
+VetRec and VetReception both sit between a ringing phone and a veterinary practice's schedule, but they are built around different assumptions. VetRec is a name buyers encounter when they search for a vetrec alternative, usually because they want calls handled without adding a person to the overnight rota. VetReception answers every call a veterinary practice cannot get to — after hours, during surgery, and at three in the morning — triages it against the practice's own emergency protocol rather than a generic script, books the appointment straight into the PIMS, and leaves the front desk a written summary instead of a voicemail to work through.
