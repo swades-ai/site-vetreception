@@ -8,6 +8,10 @@ VetReception answers every call a veterinary practice cannot get to — after ho
 
 - [VetReception: 24/7 Vet Call Answering Into Your PIMS](https://vetreception.swades.ai/): VetReception answers every veterinary call, triages against the practice's own written emergency protocol, and books straight into the PIMS.
 
+## Comparisons
+
+- [AllyDVM Alternative: VetReception vs AllyDVM Compared](https://vetreception.swades.ai/vetreception-vs-allydvm/): Comparing VetReception and AllyDVM for veterinary call handling: triage against the practice's own written emergency protocol, PIMS booking, and what each does.
+
 ## Pages
 
 - [Vet Clinic Missed Calls: What They Cost and How to Stop Them](https://vetreception.swades.ai/the-problem-in-the-words-veterinary-practices-use/): Missed calls at a veterinary practice are not a front-desk failure. Here is what they cost, why they persist, and how calls get answered and booked.
