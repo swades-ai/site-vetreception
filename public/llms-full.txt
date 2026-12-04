@@ -11,6 +11,7 @@ VetReception answers every call a veterinary practice cannot get to — after ho
 ## Comparisons
 
 - [AllyDVM Alternative: VetReception vs AllyDVM Compared](https://vetreception.swades.ai/vetreception-vs-allydvm/): Comparing VetReception and AllyDVM for veterinary call handling: triage against the practice's own written emergency protocol, PIMS booking, and what each does.
+- [DialIQ Alternative: VetReception vs DialIQ Compared](https://vetreception.swades.ai/vetreception-vs-dialiq/): Comparing VetReception and DialIQ for veterinary practices: call answering, triage against your own protocol, PIMS booking, and what each does not do.
 
 ## Pages
 
@@ -42,6 +43,11 @@ VetReception answers every call a veterinary practice cannot get to — after ho
 - [Vetspire Integration: 24/7 Vet Call Answering and Booking](https://vetreception.swades.ai/blog/vetspire-integration/): How VetReception connects to Vetspire: calls answered 24/7, triaged against the practice's own written emergency protocol, and booked straight into the PIMS.
 
 ---
+
+## AllyDVM Alternative: VetReception vs AllyDVM Compared
+https://vetreception.swades.ai/vetreception-vs-allydvm/
+
+AllyDVM and VetReception both sit between a pet owner and the practice's front desk, but they were built for different jobs. AllyDVM is a client engagement and marketing platform: reminders, newsletters, a practice app, and the communication layer that keeps existing clients in touch with the clinic. VetReception is a call answering and booking service: it picks up the line when nobody at the practice can, sorts the call, and writes the result into the practice management system.
 
 ## Veterinary Practices Pricing: How VetReception Is Priced
 https://vetreception.swades.ai/pricing-for-veterinary-practices/
@@ -163,7 +169,7 @@ https://vetreception.swades.ai/the-terms-veterinary-practices-use/
 
 Most veterinary call answering products are sold with the same six words — answer, triage, book, integrate, summarise, escalate — and mean different things by each. Two vendors can both claim "triage" while one applies a generic urgency model and the other reads the practice's own written emergency protocol. Getting the definitions straight first is what makes a demo comparable, and it is what makes a quote comparable.
 
-## AllyDVM Alternative: VetReception vs AllyDVM Compared
-https://vetreception.swades.ai/vetreception-vs-allydvm/
+## DialIQ Alternative: VetReception vs DialIQ Compared
+https://vetreception.swades.ai/vetreception-vs-dialiq/
 
-AllyDVM and VetReception both sit between a pet owner and the practice's front desk, but they were built for different jobs. AllyDVM is a client engagement and marketing platform: reminders, newsletters, a practice app, and the communication layer that keeps existing clients in touch with the clinic. VetReception is a call answering and booking service: it picks up the line when nobody at the practice can, sorts the call, and writes the result into the practice management system.
+DialIQ is a call answering service. VetReception is a call answering service built for veterinary practices, and the difference shows up in what happens after the phone is picked up. VetReception answers every call a veterinary practice cannot get to — after hours, during surgery, and at three in the morning — triages it against the practice's own emergency protocol rather than a generic script, books the appointment straight into the PIMS, and leaves the front desk a written summary instead of a voicemail to work through.
