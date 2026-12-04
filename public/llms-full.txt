@@ -8,6 +8,10 @@ VetReception answers every call a veterinary practice cannot get to — after ho
 
 - [VetReception: 24/7 Vet Call Answering Into Your PIMS](https://vetreception.swades.ai/): VetReception answers every veterinary call, triages against the practice's own written emergency protocol, and books straight into the PIMS.
 
+## Comparisons
+
+- [AllyDVM Alternative: VetReception vs AllyDVM Compared](https://vetreception.swades.ai/vetreception-vs-allydvm/): Comparing VetReception and AllyDVM for veterinary call handling: triage against the practice's own written emergency protocol, PIMS booking, and what each does.
+
 ## Pages
 
 - [Vet Clinic Missed Calls: What They Cost and How to Stop Them](https://vetreception.swades.ai/the-problem-in-the-words-veterinary-practices-use/): Missed calls at a veterinary practice are not a front-desk failure. Here is what they cost, why they persist, and how calls get answered and booked.
@@ -149,12 +153,17 @@ https://vetreception.swades.ai/blog/veterinary-client-communication/
 
 Veterinary client communication begins with whether the phone gets answered at all. A practice that answers every call, sorts it against the protocol its own veterinarians wrote, and books the appointment into the PIMS has solved the part of client communication that happens before the client ever reaches the building.
 
+## Veterinary Practice Benchmarks: Call Answering Data
+https://vetreception.swades.ai/blog/benchmarks-for-veterinary-practices/
+
+No trade body publishes veterinary call-handling benchmarks, so the only numbers that survive scrutiny are the ones your own phone system already produces. This page sets out which figures to pull, what to ask a vendor to prove, and how to score the answers on your own call sample rather than a demo line.
+
 ## Veterinary Practice Phone Terms: A Working Glossary
 https://vetreception.swades.ai/the-terms-veterinary-practices-use/
 
 Most veterinary call answering products are sold with the same six words — answer, triage, book, integrate, summarise, escalate — and mean different things by each. Two vendors can both claim "triage" while one applies a generic urgency model and the other reads the practice's own written emergency protocol. Getting the definitions straight first is what makes a demo comparable, and it is what makes a quote comparable.
 
-## Veterinary Practice Benchmarks: Call Answering Data
-https://vetreception.swades.ai/blog/benchmarks-for-veterinary-practices/
+## AllyDVM Alternative: VetReception vs AllyDVM Compared
+https://vetreception.swades.ai/vetreception-vs-allydvm/
 
-No trade body publishes veterinary call-handling benchmarks, so the only numbers that survive scrutiny are the ones your own phone system already produces. This page sets out which figures to pull, what to ask a vendor to prove, and how to score the answers on your own call sample rather than a demo line.
+AllyDVM and VetReception both sit between a pet owner and the practice's front desk, but they were built for different jobs. AllyDVM is a client engagement and marketing platform: reminders, newsletters, a practice app, and the communication layer that keeps existing clients in touch with the clinic. VetReception is a call answering and booking service: it picks up the line when nobody at the practice can, sorts the call, and writes the result into the practice management system.
