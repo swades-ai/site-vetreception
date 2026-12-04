@@ -14,6 +14,7 @@ VetReception answers every call a veterinary practice cannot get to — after ho
 - [DialIQ Alternative: VetReception vs DialIQ Compared](https://vetreception.swades.ai/vetreception-vs-dialiq/): Comparing VetReception and DialIQ for veterinary practices: call answering, triage against your own protocol, PIMS booking, and what each does not do.
 - [GuardianVets Alternative: VetReception vs GuardianVets](https://vetreception.swades.ai/vetreception-vs-guardianvets/): Comparing GuardianVets and VetReception for veterinary call answering: triage protocol, PIMS booking, after-hours coverage and how each is priced.
 - [PetDesk Alternative: VetReception vs PetDesk Compared](https://vetreception.swades.ai/vetreception-vs-petdesk/): Comparing VetReception and PetDesk as a petdesk alternative: how each handles after-hours calls, triage against your protocol, and PIMS booking.
+- [VetRec Alternative: VetReception vs VetRec Compared](https://vetreception.swades.ai/vetreception-vs-vetrec/): VetRec alternative compared: how VetReception answers, triages against the practice's own written emergency protocol, and books into the PIMS.
 
 ## Pages
 
@@ -60,6 +61,11 @@ DialIQ is a call answering service. VetReception is a call answering service bui
 https://vetreception.swades.ai/vetreception-vs-guardianvets/
 
 GuardianVets is a veterinary call answering service: calls reach a person who works from the practice's instructions, and the practice gets the message afterwards. VetReception is a call answering layer that answers, triages and books, then writes the booking back into the practice management system. The difference that matters to a practice running one to six veterinarians with no overnight front desk is where the call ends: in a message queue, or in the schedule.
+
+## PetDesk Alternative: VetReception vs PetDesk Compared
+https://vetreception.swades.ai/vetreception-vs-petdesk/
+
+PetDesk is a client communication and engagement platform for veterinary practices: appointment reminders, client messaging, a mobile app, and online booking requests. It is built around the client relationship over time — reminders, rebooking prompts, and messages that keep a pet owner connected to the practice between visits. VetReception is a phone layer. It answers the calls a practice cannot get to, triages them, and books them, and it exists because the phone is where most of a practice's unclaimed revenue and most of its after-hours risk sit.
 
 ## Veterinary Practices Pricing: How VetReception Is Priced
 https://vetreception.swades.ai/pricing-for-veterinary-practices/
@@ -181,7 +187,7 @@ https://vetreception.swades.ai/the-terms-veterinary-practices-use/
 
 Most veterinary call answering products are sold with the same six words — answer, triage, book, integrate, summarise, escalate — and mean different things by each. Two vendors can both claim "triage" while one applies a generic urgency model and the other reads the practice's own written emergency protocol. Getting the definitions straight first is what makes a demo comparable, and it is what makes a quote comparable.
 
-## PetDesk Alternative: VetReception vs PetDesk Compared
-https://vetreception.swades.ai/vetreception-vs-petdesk/
+## VetRec Alternative: VetReception vs VetRec Compared
+https://vetreception.swades.ai/vetreception-vs-vetrec/
 
-PetDesk is a client communication and engagement platform for veterinary practices: appointment reminders, client messaging, a mobile app, and online booking requests. It is built around the client relationship over time — reminders, rebooking prompts, and messages that keep a pet owner connected to the practice between visits. VetReception is a phone layer. It answers the calls a practice cannot get to, triages them, and books them, and it exists because the phone is where most of a practice's unclaimed revenue and most of its after-hours risk sit.
+VetRec and VetReception both sit between a ringing phone and a veterinary practice's schedule, but they are built around different assumptions. VetRec is a name buyers encounter when they search for a vetrec alternative, usually because they want calls handled without adding a person to the overnight rota. VetReception answers every call a veterinary practice cannot get to — after hours, during surgery, and at three in the morning — triages it against the practice's own emergency protocol rather than a generic script, books the appointment straight into the PIMS, and leaves the front desk a written summary instead of a voicemail to work through.
