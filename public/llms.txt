@@ -15,6 +15,7 @@ VetReception answers every call a veterinary practice cannot get to — after ho
 - [GuardianVets Alternative: VetReception vs GuardianVets](https://vetreception.swades.ai/vetreception-vs-guardianvets/): Comparing GuardianVets and VetReception for veterinary call answering: triage protocol, PIMS booking, after-hours coverage and how each is priced.
 - [PetDesk Alternative: VetReception vs PetDesk Compared](https://vetreception.swades.ai/vetreception-vs-petdesk/): Comparing VetReception and PetDesk as a petdesk alternative: how each handles after-hours calls, triage against your protocol, and PIMS booking.
 - [VetRec Alternative: VetReception vs VetRec Compared](https://vetreception.swades.ai/vetreception-vs-vetrec/): VetRec alternative compared: how VetReception answers, triages against the practice's own written emergency protocol, and books into the PIMS.
+- [VetReception Comparison: Vet Answering Options Compared](https://vetreception.swades.ai/compare-vetreception/): A VetReception comparison for independent veterinary practices: how triage, PIMS booking and after-hours answering differ across the options you are weighing.
 
 ## Pages
 
