@@ -25,6 +25,7 @@ VetReception answers every call a veterinary practice cannot get to — after ho
 - [Veterinary Practices Use VetReception: Calls, Triage, PIMS](https://vetreception.swades.ai/how-veterinary-practices-use-it/): How veterinary practices use VetReception: every call answered, triaged against the practice's own written emergency protocol, booked into the PIMS.
 - [VetReception BAA First: Lock Access and Upload Links](https://vetreception.swades.ai/help/vetreception-security-and-compliance-baa-first-lock-access-and-upload-links-remi/): VetReception's BAA-first paperwork flow: lock access, send upload links, reminders, Withdraw, signed time and sender label on every document.
 - [VetReception Demo Papers by Customer: BAA and MNDA Twice](https://vetreception.swades.ai/help/vetreception-security-and-compliance-demo-papers-by-customer-never-send-the-baa/): How VetReception keeps demo papers by customer so a practice never signs the same BAA and MNDA twice, and what the trust page records after a demo.
+- [VetReception Demos Search: Recorded Call, BAA and MNDA](https://vetreception.swades.ai/help/vetreception-security-and-compliance-demos-search-add-a-recorded-call-to-demos-s/): How to add a recorded call to Demos in VetReception so its rep can send the BAA and MNDA, with the steps in order and what the practice sees.
 - [VetReception Integrations: PIMS Booking and Call Summaries](https://vetreception.swades.ai/works-with-the-software-veterinary-practices-already-run/): Which practice management systems VetReception books into, what each connection writes back, how setup runs, and what happens on a clinical call.
 - [VetReception One New Page After a Demo: BAA and MNDA](https://vetreception.swades.ai/help/vetreception-security-and-compliance-one-new-page-for-everything-after-a-demo-wi/): After a VetReception demo, one new page per customer holds the BAA and MNDA, sent once through DocuSeal. Here is how the paperwork flow works.
 
@@ -141,6 +142,11 @@ https://vetreception.swades.ai/help/vetreception-security-and-compliance-baa-fir
 
 A business associate agreement is the first document a veterinary practice signs with VetReception, before any call data moves and before any demo recording is shared. The workflow that shipped for this is deliberately narrow: lock access, send an upload link, remind on a schedule, allow Withdraw, and record a signed time and a sender label on every artifact. The point is that a practice never has to chase a document or wonder which version of it is current.
 
+## VetReception Demo Papers by Customer: BAA and MNDA Twice
+https://vetreception.swades.ai/help/vetreception-security-and-compliance-demo-papers-by-customer-never-send-the-baa/
+
+A practice that has already signed a BAA and an MNDA for one demo should not be asked to sign the same two documents again for the next one. VetReception keeps the demo papers by customer, so the second demo, the third demo and the renewal all point at the same signed set. This page is the help-centre answer for that behaviour, and it is written for the person on the practice side who has to explain to an office manager why a signature request arrived twice.
+
 ## VetReception Integrations: PIMS Booking and Call Summaries
 https://vetreception.swades.ai/works-with-the-software-veterinary-practices-already-run/
 
@@ -211,7 +217,7 @@ https://vetreception.swades.ai/the-terms-veterinary-practices-use/
 
 Most veterinary call answering products are sold with the same six words — answer, triage, book, integrate, summarise, escalate — and mean different things by each. Two vendors can both claim "triage" while one applies a generic urgency model and the other reads the practice's own written emergency protocol. Getting the definitions straight first is what makes a demo comparable, and it is what makes a quote comparable.
 
-## VetReception Demo Papers by Customer: BAA and MNDA Twice
-https://vetreception.swades.ai/help/vetreception-security-and-compliance-demo-papers-by-customer-never-send-the-baa/
+## VetReception Demos Search: Recorded Call, BAA and MNDA
+https://vetreception.swades.ai/help/vetreception-security-and-compliance-demos-search-add-a-recorded-call-to-demos-s/
 
-A practice that has already signed a BAA and an MNDA for one demo should not be asked to sign the same two documents again for the next one. VetReception keeps the demo papers by customer, so the second demo, the third demo and the renewal all point at the same signed set. This page is the help-centre answer for that behaviour, and it is written for the person on the practice side who has to explain to an office manager why a signature request arrived twice.
+A practice asked how to add a recorded call to Demos so its rep can send the BAA and MNDA. The answer: open the demo record in Demos, use search to find the recorded call, attach it to that demo, and the rep can then send the BAA and MNDA from the same record. This page sets out the steps in the order they happen and what the practice sees at each one.
