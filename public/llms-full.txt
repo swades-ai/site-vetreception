@@ -23,6 +23,7 @@ VetReception answers every call a veterinary practice cannot get to — after ho
 - [Veterinary Practice Phone Terms: A Working Glossary](https://vetreception.swades.ai/the-terms-veterinary-practices-use/): A working glossary of the phone terms veterinary practices use when comparing call answering vendors, with definitions, examples and the questions to ask.
 - [Veterinary Practices Pricing: How VetReception Is Priced](https://vetreception.swades.ai/pricing-for-veterinary-practices/): How VetReception pricing works for veterinary practices: what sets the price, what is included, what you pay today for after-hours coverage, and the FAQ.
 - [Veterinary Practices Use VetReception: Calls, Triage, PIMS](https://vetreception.swades.ai/how-veterinary-practices-use-it/): How veterinary practices use VetReception: every call answered, triaged against the practice's own written emergency protocol, booked into the PIMS.
+- [VetReception BAA First: Lock Access and Upload Links](https://vetreception.swades.ai/help/vetreception-security-and-compliance-baa-first-lock-access-and-upload-links-remi/): VetReception's BAA-first paperwork flow: lock access, send upload links, reminders, Withdraw, signed time and sender label on every document.
 - [VetReception Integrations: PIMS Booking and Call Summaries](https://vetreception.swades.ai/works-with-the-software-veterinary-practices-already-run/): Which practice management systems VetReception books into, what each connection writes back, how setup runs, and what happens on a clinical call.
 - [VetReception One New Page After a Demo: BAA and MNDA](https://vetreception.swades.ai/help/vetreception-security-and-compliance-one-new-page-for-everything-after-a-demo-wi/): After a VetReception demo, one new page per customer holds the BAA and MNDA, sent once through DocuSeal. Here is how the paperwork flow works.
 
@@ -139,6 +140,11 @@ https://vetreception.swades.ai/works-with-the-software-veterinary-practices-alre
 
 An integration is the difference between a call that was answered and an appointment that exists. VetReception answers the calls your front desk cannot get to, and the connection is what turns that answered call into a booking written into the PIMS as a real appointment on the real schedule, with the client and patient matched to existing records where they exist.
 
+## VetReception One New Page After a Demo: BAA and MNDA
+https://vetreception.swades.ai/help/vetreception-security-and-compliance-one-new-page-for-everything-after-a-demo-wi/
+
+After a demo, a practice needs two signed documents before anything goes live: a Business Associate Agreement and a mutual non-disclosure agreement. The change shipped for VetReception puts both on one new page per customer, so the rep sends one link instead of two attachments in two emails. The page exists so that a practice can see exactly which papers are outstanding, sign them, and stop chasing a thread that has gone quiet.
+
 ## Vetspire Integration: 24/7 Vet Call Answering and Booking
 https://vetreception.swades.ai/blog/vetspire-integration/
 
@@ -199,7 +205,7 @@ https://vetreception.swades.ai/the-terms-veterinary-practices-use/
 
 Most veterinary call answering products are sold with the same six words — answer, triage, book, integrate, summarise, escalate — and mean different things by each. Two vendors can both claim "triage" while one applies a generic urgency model and the other reads the practice's own written emergency protocol. Getting the definitions straight first is what makes a demo comparable, and it is what makes a quote comparable.
 
-## VetReception One New Page After a Demo: BAA and MNDA
-https://vetreception.swades.ai/help/vetreception-security-and-compliance-one-new-page-for-everything-after-a-demo-wi/
+## VetReception BAA First: Lock Access and Upload Links
+https://vetreception.swades.ai/help/vetreception-security-and-compliance-baa-first-lock-access-and-upload-links-remi/
 
-After a demo, a practice needs two signed documents before anything goes live: a Business Associate Agreement and a mutual non-disclosure agreement. The change shipped for VetReception puts both on one new page per customer, so the rep sends one link instead of two attachments in two emails. The page exists so that a practice can see exactly which papers are outstanding, sign them, and stop chasing a thread that has gone quiet.
+A business associate agreement is the first document a veterinary practice signs with VetReception, before any call data moves and before any demo recording is shared. The workflow that shipped for this is deliberately narrow: lock access, send an upload link, remind on a schedule, allow Withdraw, and record a signed time and a sender label on every artifact. The point is that a practice never has to chase a document or wonder which version of it is current.

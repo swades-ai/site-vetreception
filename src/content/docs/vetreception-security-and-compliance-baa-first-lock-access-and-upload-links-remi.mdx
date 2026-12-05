@@ -1,0 +1,76 @@
+---
+title: "VetReception BAA First: Lock Access and Upload Links"
+description: "VetReception's BAA-first paperwork flow: lock access, send upload links, reminders, Withdraw, signed time and sender label on every document."
+pageType: "doc"
+keyword: "vetreception baa first: lock access and upload links; reminder, withdraw, signed time, sender label compliance"
+schemaType: "Article"
+publishedAt: "2026-12-05"
+updatedAt: "2026-12-04"
+brand: "VetReception"
+faq:
+  - q: "Why does VetReception ask for a BAA before showing a demo?"
+    a: "Because a useful demo for a veterinary practice involves recorded calls, and those recordings contain client names, pet names, phone numbers and clinical detail. Sending a recording to a prospect before a business associate agreement is in place is the sequence the workflow was built to prevent. Locking access first and executing the BAA first means the demo can use real material without exposing protected health information. The same order applies to the mutual NDA that accompanies the BAA, so a practice signs once rather than twice."
+  - q: "What does \"lock access\" actually stop me from doing?"
+    a: "It stops call recordings and account data from being moved until the BAA is executed. You can still have the conversation, ask questions and see how the product works at a general level. What you cannot do is have your own recordings processed or your account populated with live call data. The lock releases when the signed document is recorded, and the signed time on that document is what the account uses to decide when that happens. It is a gate on data movement, not a gate on talking to us."
+  - q: "What is the difference between Withdraw and just sending a new document?"
+    a: "Withdraw pulls the outstanding document back so there is one live version per practice. If the wrong template went out, or the signatory changed between the call and the signature, the sender withdraws the first document rather than issuing a second one alongside it. Sending a replacement without withdrawing leaves two near-identical documents in circulation, and it becomes unclear which one the signed time belongs to. Withdraw keeps the record unambiguous, which matters when someone later asks which agreement is in force."
+  - q: "Who sees the reminder, and what does the sender label do?"
+    a: "The reminder goes to the sender rather than to a shared inbox, so one person owns the outstanding item. The sender label on each document identifies who sent it, which is how a practice knows who to reply to and how the internal team knows which representative owns the open item. On a shared account, without a sender label a reminder has no owner and the document can sit unsigned for weeks. The label is attached to the document itself, so it survives forwarding and does not depend on anyone remembering the thread."
+  - q: "Does the signed time mean anything beyond a timestamp?"
+    a: "The signed time is the point the agreement took effect, and it is what a practice points to when an auditor or an insurer asks when the BAA became active. It is also what the account uses to decide when access unlocks. It is a timestamp on the executed document, not a claim about how quickly any particular practice signs or how long the process takes. If a practice needs to demonstrate the sequence of events around a data access decision, the signed time is the record that shows it."
+  - q: "Is this the same as the security and compliance assessment?"
+    a: "No. This page covers the paperwork workflow: locking access, sending upload links, reminders, Withdraw, signed time and sender label. The security assessment programme — the controls inside the call platform and how they are evaluated — is documented separately. A practice usually needs both, but they answer different questions. The paperwork workflow establishes that an agreement exists and when it took effect; the assessment material describes what the platform does with data once it is inside. Ask for both if your compliance officer needs the full picture."
+---
+
+<span data-studio-release="ab2e0adb5f9629aa0286ea0c95a15fe938f4c8d0928732fda3e4ec0b81b46840" hidden></span>
+## What "BAA first" means in the VetReception workflow
+
+A business associate agreement is the first document a veterinary practice signs with VetReception, before any call data moves and before any demo recording is shared. The workflow that shipped for this is deliberately narrow: lock access, send an upload link, remind on a schedule, allow Withdraw, and record a signed time and a sender label on every artifact. The point is that a practice never has to chase a document or wonder which version of it is current.
+
+This page describes that workflow as it was explained to a customer. It does not describe features beyond it, and it does not quote prices.
+
+## The steps, in the order they happen
+
+### 1. Lock access
+
+Access to a practice's call recordings and account data is locked until the BAA is executed. Locking is the first step rather than the last because the alternative — granting access and papering it afterwards — is the failure mode the workflow exists to prevent. A locked account can still be discussed on a call; it cannot be used to move protected health information.
+
+### 2. Send the upload link
+
+The practice receives a link to upload its own signed documents rather than a request to email attachments. Upload links keep the signed copy in one place and give the sender a record that the file arrived. The same link mechanism is used for the BAA and for the mutual NDA that accompanies it, so a practice is not asked to learn two different processes.
+
+### 3. Reminder
+
+A reminder is scheduled against the outstanding document. The reminder exists because the gap between "we agreed on the call" and "the signature is in" is where deals and compliance both stall. The reminder goes to the sender, not to a shared inbox, so there is one person who knows the document is still open.
+
+### 4. Withdraw
+
+Withdraw lets the sender pull a document back. If the wrong template went out, or the practice's signatory changed, the sender withdraws rather than sending a second document alongside the first. Withdrawing keeps one live document per practice instead of a stack of near-identical PDFs.
+
+### 5. Signed time
+
+Every executed document carries a signed time. The signed time is what a practice points to when an auditor or an insurer asks when the agreement took effect, and it is what the account uses to decide when access unlocks. A signed time is a timestamp on the document, not a claim about how quickly any particular practice signs.
+
+### 6. Sender label
+
+Each document carries a sender label identifying who sent it. On a shared account, the sender label is how a practice knows which person to reply to, and how the internal team knows which rep owns the outstanding item. Without it, a reminder has no owner.
+
+## Why the BAA comes before the demo papers
+
+The BAA is signed first because the demo itself can involve recorded calls. A recorded call from a veterinary practice contains client names, pet names, phone numbers and clinical detail. Sending that recording to a prospect before a BAA is in place is the sequence the workflow was built to stop. Once the BAA is executed, the demo papers — the BAA itself and the mutual NDA — are sent once, to the right signatory, with the signed time and sender label attached.
+
+Practices comparing answering options often ask about this before anything else. The comparison pages cover the commercial side; this page covers the paperwork side. See [AllyDVM Alternative: VetReception vs AllyDVM Compared](/vetreception-vs-allydvm/) and [GuardianVets Alternative: VetReception vs GuardianVets Compared](/vetreception-vs-guardianvets/) for how the two products differ on call handling, and [PetDesk Alternative: VetReception vs PetDesk Compared](/vetreception-vs-petdesk/) for the client-communication side.
+
+## How this connects to call handling
+
+A signed BAA is what makes the rest of the product usable. Once access unlocks, calls are answered and triaged against the practice's own written emergency protocol, and the booking is written into the PIMS so the front desk sees an appointment rather than a message. The AI never gives clinical advice; anything clinical is routed to a named person at the practice. The paperwork workflow and the call workflow are separate systems, but the first gates the second.
+
+For how calls are actually handled after access unlocks, see [Veterinary Practices Use VetReception: Calls, Triage, PIMS](/how-veterinary-practices-use-it/) and [VetReception Integrations: PIMS Booking and Call Summaries](/works-with-the-software-veterinary-practices-already-run/). For the after-hours case specifically, [After Hours Vet Phone Answering](/blog/after-hours-vet-phone-answering/) walks through what happens between midnight and 7am.
+
+## What this page does not cover
+
+This page does not describe pricing, contract length, or the technical controls inside the call platform. It also does not describe the security assessment programme, which is documented separately. If you are evaluating the product rather than the paperwork, start with [VetReception: 24/7 Vet Call Answering Into Your PIMS](/) and the [Veterinary Answering Service](/blog/veterinary-answering-service/) page.
+
+## Questions a practice should settle before signing
+
+Before the BAA is executed, a practice should know who its authorised signatory is, whether its own compliance officer needs to review the mutual NDA, and which staff members will have access once the account unlocks. Those are practice-side decisions; the workflow records the outcome but does not make them. Settling them before the upload link is sent is what keeps the signed time meaningful.
