@@ -24,6 +24,7 @@ VetReception answers every call a veterinary practice cannot get to — after ho
 - [Veterinary Practices Pricing: How VetReception Is Priced](https://vetreception.swades.ai/pricing-for-veterinary-practices/): How VetReception pricing works for veterinary practices: what sets the price, what is included, what you pay today for after-hours coverage, and the FAQ.
 - [Veterinary Practices Use VetReception: Calls, Triage, PIMS](https://vetreception.swades.ai/how-veterinary-practices-use-it/): How veterinary practices use VetReception: every call answered, triaged against the practice's own written emergency protocol, booked into the PIMS.
 - [VetReception Integrations: PIMS Booking and Call Summaries](https://vetreception.swades.ai/works-with-the-software-veterinary-practices-already-run/): Which practice management systems VetReception books into, what each connection writes back, how setup runs, and what happens on a clinical call.
+- [VetReception One New Page After a Demo: BAA and MNDA](https://vetreception.swades.ai/help/vetreception-security-and-compliance-one-new-page-for-everything-after-a-demo-wi/): After a VetReception demo, one new page per customer holds the BAA and MNDA, sent once through DocuSeal. Here is how the paperwork flow works.
 
 ## Blog
 
@@ -82,6 +83,11 @@ VetRec and VetReception both sit between a ringing phone and a veterinary practi
 https://vetreception.swades.ai/
 
 VetReception answers every call a veterinary practice cannot get to — after hours, during surgery, and at three in the morning — triages it against the practice's own written emergency protocol rather than a generic script, books the appointment straight into the PIMS, and leaves the front desk a written summary instead of a voicemail to work through.
+
+## VetReception Comparison: Vet Answering Options Compared
+https://vetreception.swades.ai/compare-vetreception/
+
+Most veterinary call answering options look similar on a features page. The differences that matter to an independent practice show up in three places: who writes the triage rules, whether the booking lands in your practice management system or in a message, and what the front desk finds waiting in the morning. VetReception answers every call a veterinary practice cannot get to — after hours, during surgery, and at three in the morning — triages it against the practice's own written emergency protocol rather than a generic script, books the appointment straight into the PIMS, and leaves the front desk a written summary instead of a voicemail to work through.
 
 ## After Hours Vet Phone Answering: How It Works 24/7
 https://vetreception.swades.ai/blog/after-hours-vet-phone-answering/
@@ -193,7 +199,7 @@ https://vetreception.swades.ai/the-terms-veterinary-practices-use/
 
 Most veterinary call answering products are sold with the same six words — answer, triage, book, integrate, summarise, escalate — and mean different things by each. Two vendors can both claim "triage" while one applies a generic urgency model and the other reads the practice's own written emergency protocol. Getting the definitions straight first is what makes a demo comparable, and it is what makes a quote comparable.
 
-## VetReception Comparison: Vet Answering Options Compared
-https://vetreception.swades.ai/compare-vetreception/
+## VetReception One New Page After a Demo: BAA and MNDA
+https://vetreception.swades.ai/help/vetreception-security-and-compliance-one-new-page-for-everything-after-a-demo-wi/
 
-Most veterinary call answering options look similar on a features page. The differences that matter to an independent practice show up in three places: who writes the triage rules, whether the booking lands in your practice management system or in a message, and what the front desk finds waiting in the morning. VetReception answers every call a veterinary practice cannot get to — after hours, during surgery, and at three in the morning — triages it against the practice's own written emergency protocol rather than a generic script, books the appointment straight into the PIMS, and leaves the front desk a written summary instead of a voicemail to work through.
+After a demo, a practice needs two signed documents before anything goes live: a Business Associate Agreement and a mutual non-disclosure agreement. The change shipped for VetReception puts both on one new page per customer, so the rep sends one link instead of two attachments in two emails. The page exists so that a practice can see exactly which papers are outstanding, sign them, and stop chasing a thread that has gone quiet.
