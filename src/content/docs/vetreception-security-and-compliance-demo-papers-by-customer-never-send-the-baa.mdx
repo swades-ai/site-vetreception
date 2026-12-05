@@ -1,0 +1,82 @@
+---
+title: "VetReception Demo Papers by Customer: BAA and MNDA Twice"
+description: "How VetReception keeps demo papers by customer so a practice never signs the same BAA and MNDA twice, and what the trust page records after a demo."
+pageType: "doc"
+keyword: "vetreception demo papers by customer: never send the baa and mnda twice compliance"
+schemaType: "Article"
+publishedAt: "2026-12-05"
+updatedAt: "2026-12-04"
+brand: "VetReception"
+faq:
+  - q: "Do we have to sign a new BAA and MNDA for every demo?"
+    a: "No. The papers are held against the customer record, not against the individual demo. Once a practice has a signed BAA and MNDA on file, a later demo with the same practice does not generate a new pair. If a rep opens a new demo record for a practice that has already signed, the send action reads the existing signed state and issues nothing. The only time a document is sent again is when it is genuinely missing from the record, which is usually the MNDA when a BAA is already in place from an earlier review."
+  - q: "What happens if a duplicate signature request does arrive?"
+    a: "Reply to the sender with the date the papers were signed and the name of the person who signed them. The rep can then check the customer record, confirm the signed state and withdraw the duplicate request. The practice does not need to sign again to clear it. If the practice cannot locate its own copy, the rep can retrieve the signed document from the customer record rather than issuing a fresh one, which is the reason the papers are stored against the customer rather than the meeting."
+  - q: "Does the BAA cover the call recordings as well as the live calls?"
+    a: "The BAA is the agreement that governs protected health information handled on the practice's behalf, and it is signed before access is granted rather than after. The order in which access is locked and documents are signed for a new practice is set out on the BAA first page. This page covers what happens after that first signature, when the same practice is demoed again. If a practice is unsure whether a specific recording falls inside the agreement, that is a question for the practice's own counsel, not for a rep."
+  - q: "Who on our side should sign, and what if that person leaves?"
+    a: "The practice decides who is authorised to sign a BAA; that is not a product setting. If the person who signed later leaves the practice, the signed papers remain valid against the practice itself, because the agreement is with the practice and not with an individual. The practice should tell its rep who the new named contact is so the customer record stays accurate. That is a one-line update to the record, not a re-signature, and it does not interrupt call handling."
+  - q: "Does any of this change what we pay?"
+    a: "No. The demo papers are a precondition for handling calls, not a billable item, and keeping them on the customer record does not change the pricing structure for a practice. Pricing for a practice of a given size is explained on the veterinary practices pricing page rather than as a rate card here. Nothing on this page adds a fee, and nothing on this page removes one. If a practice wants to understand its own pricing, that is a conversation with its rep."
+---
+
+<span data-studio-release="4036741409f717eade0e4bb2e8dcaa510151beec3c9eefb1cb2f3caa1c8c2e48" hidden></span>
+## What this page answers
+
+A practice that has already signed a BAA and an MNDA for one demo should not be asked to sign the same two documents again for the next one. VetReception keeps the demo papers by customer, so the second demo, the third demo and the renewal all point at the same signed set. This page is the help-centre answer for that behaviour, and it is written for the person on the practice side who has to explain to an office manager why a signature request arrived twice.
+
+The short version: the papers belong to the customer record, not to the meeting. Once they are signed and stored against that record, a rep sending a new demo link does not generate a fresh BAA or MNDA for the same customer.
+
+## Why duplicate papers happen in the first place
+
+Duplicate signature requests are almost never a policy decision. They come from the way demo tooling is organised. A recorded call sits in a list, a rep opens it, and the send action is attached to the call rather than to the practice. Two reps working the same practice from two different call records will each see an unsigned state and each send the same two documents.
+
+The practice experiences this as paperwork churn. The office manager signs a BAA in March, signs an MNDA in March, and then gets both again in June because a different rep picked up the account. Nothing about the practice changed. The fix is to make the customer record the thing that holds the papers, and to make the send action read from that record before it writes anything new.
+
+## The steps in the order they happen
+
+When a demo is recorded and a rep needs to send the papers, the sequence is:
+
+1. The rep opens the demo record and adds the recorded call to Demos, so the call is attached to a named practice rather than sitting loose in a list.
+2. The system checks the customer record for an existing signed BAA and MNDA before offering a send action.
+3. If both are already signed and stored, the rep sends nothing. The demo proceeds and the papers stay where they are.
+4. If one or both are missing, the send action issues only the missing document, not the pair.
+5. The signed document is written back to the customer record with the signed time, so the next rep sees a signed state rather than an open one.
+
+That order matters because it puts the check before the send. A check that runs after the send is a duplicate with extra steps.
+
+## What the practice sees, and what it does not
+
+From the practice side, the visible change is that a second demo does not produce a second signature request. If a practice has already signed, the rep confirms that the papers are on file and moves on to the demo itself. If a practice has not signed, it receives the document it is actually missing, which is usually the MNDA when a BAA is already in place from an earlier vendor review.
+
+The practice does not see the internal list of demo records, and it does not need to. What it sees is one signature request per document per customer, and a signed copy it can retrieve later without asking a rep to resend it.
+
+## How this connects to call handling
+
+The same customer record that holds the demo papers is the record that holds the practice's configuration for live calls. Triage follows the practice's own written emergency protocol, and booking is written into the PIMS, so the practice's protocol and its PIMS details are already stored against that customer. Keeping the BAA and MNDA on the same record means the compliance paperwork and the operational configuration are not split across two systems that disagree about who the customer is.
+
+That matters at renewal. A practice that changes its protocol, adds a location or switches PIMS should not have to re-sign the same two documents because the operational side of the account moved. For how the operational side is set up, see [VetReception integrations: PIMS booking and call summaries](/works-with-the-software-veterinary-practices-already-run/) and [veterinary triage protocol phone](/blog/veterinary-triage-protocol-phone/).
+
+## What this page does not cover
+
+The mechanics of the first BAA are on a separate page: [VetReception BAA first: lock access and upload links](/help/vetreception-security-and-compliance-baa-first-lock-access-and-upload-links-remi/). That page covers the order in which access is granted and documents are signed for a new practice. This page covers what happens after that, when the same practice is demoed again.
+
+This page also does not cover pricing. VetReception pricing is not published as a rate card on this page; the [veterinary practices pricing](/pricing-for-veterinary-practices/) page explains how pricing is structured for a practice of a given size. Nothing here changes what a practice pays.
+
+## Questions a practice should settle before signing
+
+Before a practice signs anything, it is worth settling who on the practice side is authorised to sign a BAA, whether the practice wants the BAA and MNDA signed in a particular order, and where the signed copies will be stored on the practice's own side. None of those are product settings; they are decisions the practice makes once and then reuses.
+
+It is also worth deciding what happens when the practice's named contact changes. If the office manager who signed leaves, the papers remain valid against the practice, but the practice should tell its rep who the new contact is so the record stays accurate. That is a one-line update, not a re-signature.
+
+## Where this fits with the rest of the product
+
+VetReception answers every call a veterinary practice cannot get to, and the compliance paperwork exists so that the practice can let that happen without a legal review every time a rep changes. The papers are a precondition, not a feature. Once they are on file, the practice's calls are handled against its own protocol and the front desk gets a summary rather than a voicemail to work through.
+
+For practices comparing options, the [VetReception comparison](/compare-vetreception/) page sets out how this differs from answering services that do not write into a PIMS, and the [AllyDVM alternative](/vetreception-vs-allydvm/) and [GuardianVets alternative](/vetreception-vs-guardianvets/) pages cover the specific comparisons. Pricing for those alternatives is not public where the vendor does not publish it.
+
+## What to do if a duplicate request arrives
+
+If a practice receives a second BAA or MNDA for a demo it has already signed for, the fastest resolution is to reply to the sender with the date the papers were signed and the name of the signer. The rep can then confirm the signed state on the customer record and withdraw the duplicate request. The practice does not need to sign again to make the duplicate go away.
+
+If the practice cannot find its signed copy, the rep can retrieve it from the customer record rather than issuing a new one. That retrieval is the reason the papers are stored against the customer and not against the meeting.
