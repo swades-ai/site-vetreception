@@ -1,0 +1,78 @@
+---
+title: "VetReception Demo Paperwork: BAA and MNDA Case Study"
+description: "A case study of the post-demo paperwork loop: one page per practice, DocuSeal BAA and MNDA signing, and no second send. What to check before you sign."
+pageType: "case_narrative"
+keyword: "vetreception one new page for everything after a demo, with docuseal baa and mnda case study"
+schemaType: "Article"
+publishedAt: "2026-12-06"
+updatedAt: "2026-12-05"
+brand: "VetReception"
+faq:
+  - q: "What exactly is on the page I get after a demo?"
+    a: "The page is specific to your practice and holds the Business Associate Agreement and the mutual NDA, plus the recorded call from your demo where one was captured. Your rep owns the page, so you have one link and one named contact rather than a forwarded attachment chain. The page is created once per customer, which is what stops the same documents being sent to you twice. If you need to hand the agreements to an office manager or an owner who was not on the call, you send them the same link rather than a fresh copy."
+  - q: "Do I have to sign the BAA before I can see how the system handles a call?"
+    a: "The demo itself runs without a signed BAA, because no live practice data is involved. Access to call data is locked until the BAA is executed, which is the point of the BAA-first rule. That means you can hear the system work, ask questions, and take the documents away before committing. If your practice has a compliance reviewer, the [compliance overview](/help/vetreception-security-and-compliance-compliance-soc-2-hipaa-iso-27001-assessment/) page covers the assessment side so the review can start before the demo rather than after it."
+  - q: "How does the DocuSeal signature step work in practice?"
+    a: "You sign in the browser through DocuSeal, and the signed copy is stored against your page. The sender label identifies who sent it, so your records show which rep issued the documents and when. You do not need a DocuSeal account to sign. If your practice uses a different e-signature tool internally, the signed copy is still available to download and file. The [BAA first](/help/vetreception-security-and-compliance-baa-first-lock-access-and-upload-links-remi/) page describes the surrounding access controls, including how upload links are issued."
+  - q: "What happens if someone at my practice asks for the BAA again?"
+    a: "The rep sends the existing page rather than a new copy. That is the rule the product enforces: never send the BAA and MNDA twice. It matters because two circulating copies create version ambiguity, and a compliance reviewer cannot tell which one is current. With one page per customer, there is a single URL and a single signed version. The [demo papers by customer](/help/vetreception-security-and-compliance-demo-papers-by-customer-never-send-the-baa/) page sets out how that works."
+  - q: "Does the system give clinical advice on the call?"
+    a: "No. The AI never gives clinical advice. Anything clinical is routed to a named person at your practice. What the system does is triage the call against the practice's own written emergency protocol, so an emergency is sorted the way your practice sorts it, and then book the appointment into your PIMS. The front desk receives a written summary rather than a voicemail to work through. The [veterinary triage protocol phone](/blog/veterinary-triage-protocol-phone/) page explains how calls get sorted."
+  - q: "Which PIMS systems does the booking write into?"
+    a: "The [integrations page](/works-with-the-software-veterinary-practices-already-run/) lists the systems supported, including Avimark, Cornerstone, ezyVet, Shepherd and Vetspire. Booking is written into the PIMS, so the appointment appears in the schedule your front desk already uses rather than in a separate inbox. Before the demo, check that your system is on the list and ask what the integration reads and writes. The [PIMS integration phone system](/blog/pims-integration-phone-system/) page covers that in detail."
+---
+
+<span data-studio-release="ea3e54e08220fc98fc41b38ec2a09f59ef51a9b37a86a6253f93e1ad402c1b58" hidden></span>
+After a VetReception demo, the practice should not have to chase paperwork across three email threads. The post-demo page carries the BAA and the MNDA for that customer, so the same documents are never sent twice, and DocuSeal records the signature. This case study explains what that page contains, what the demo itself produces, and what a practice should check before signing anything.
+
+## What the post-demo page is
+
+The page is created once per customer, after the demo, and it holds the two agreements a veterinary practice needs before any call data moves: a Business Associate Agreement and a mutual NDA. The rep who ran the demo owns the page, so the practice has one named person and one link rather than a forwarded attachment chain.
+
+It is not a generic download. The [VetReception demo papers by customer](/help/vetreception-security-and-compliance-demo-papers-by-customer-never-send-the-baa/) page describes the rule the product enforces: never send the BAA and MNDA twice. If a practice asks for the documents again, the rep sends the existing page, not a fresh copy.
+
+## Why one page instead of attachments
+
+A BAA sent as an email attachment is hard to version. Two copies circulate, one gets signed, and nobody is certain which one is current. A single page per customer removes that ambiguity, and it gives the practice a stable URL to hand to its own compliance reviewer.
+
+DocuSeal handles the signature step. The practice signs in the browser, the signed copy is stored, and the sender label identifies who sent it. The [BAA first: lock access and upload links](/help/vetreception-security-and-compliance-baa-first-lock-access-and-upload-links-remi/) page covers the surrounding controls: access is locked until the BAA is in place, and upload links are issued rather than open.
+
+## What the demo itself produces
+
+The demo is a working call, not a slide deck. A recorded call can be attached to the demo record so the rep can send the BAA and MNDA alongside the exact call the practice heard. That is the [Demos search](/help/vetreception-security-and-compliance-demos-search-add-a-recorded-call-to-demos-s/) behaviour: the recording lives with the demo, and the paperwork follows it.
+
+This matters for a practice that wants its office manager or owner to hear the call before signing. The same page carries the agreements and the evidence of what the system does with a call.
+
+## What the system does with a call
+
+VetReception answers every call a veterinary practice cannot get to — after hours, during surgery, and at three in the morning — triages it against the practice's own written emergency protocol rather than a generic script, books the appointment straight into the PIMS, and leaves the front desk a written summary instead of a voicemail to work through.
+
+The triage step is the part practices ask about most. The system follows the practice's own written emergency protocol, so an emergency is routed the way that practice routes it, not by a generic urgency model. Booking is written into the PIMS, which means the appointment appears in the schedule the front desk already uses. The AI never gives clinical advice; anything clinical is routed to a named person at the practice.
+
+## How this compares with the alternatives
+
+| Option | Who answers at 3am | Where the booking lands | Paperwork before data moves |
+|---|---|---|---|
+| Voicemail | Nobody | Nowhere until someone listens | None needed |
+| Human answering service | An operator reading a script | A message, typed later | Varies by vendor |
+| VetReception | The system, on the practice's protocol | Written into the PIMS | BAA and MNDA on one page per customer |
+
+The comparison is not about which option is cheapest. It is about what happens between the call and the appointment appearing in the schedule. A voicemail leaves that gap open overnight. A human answering service closes part of it, depending on how well the operator knows the practice. The [VetReception comparison](/compare-vetreception/) page sets out the full set of options.
+
+## What to check before you sign
+
+Before signing the BAA, a practice should confirm four things. First, that the page is specific to that practice and not a template shared with other customers. Second, that the signature is captured by DocuSeal with a sender label the practice can identify. Third, that access to any call data is locked until the BAA is executed. Fourth, that the MNDA covers what the practice considers confidential, not only what the vendor does.
+
+The [compliance overview](/help/vetreception-security-and-compliance-compliance-soc-2-hipaa-iso-27001-assessment/) covers the assessment side: SOC 2, HIPAA and ISO 27001. A practice that already runs a vendor review will want that page before the demo, not after.
+
+## Where the call data goes
+
+Booking is written into the PIMS the practice already runs. The [integrations page](/works-with-the-software-veterinary-practices-already-run/) lists the systems supported, and the [PIMS integration phone system](/blog/pims-integration-phone-system/) page explains what the integration must read and write. A practice on Avimark, Cornerstone, ezyVet, Shepherd or Vetspire can check its own system before the demo.
+
+## How pricing works
+
+Pricing is quoted per practice rather than published as a single number, because call volume and the number of veterinarians change what a practice needs. The [pricing page](/pricing-for-veterinary-practices/) explains how the quote is built. A practice comparing options should ask for the quote in writing alongside the BAA, so the paperwork and the commercial terms arrive together.
+
+## How to see it working
+
+The fastest way to evaluate the post-demo page is to book a demo and ask for the page before the call ends. The rep can attach the recorded call, send the BAA and MNDA, and the practice can review both documents before deciding. The [after hours vet phone answering](/blog/after-hours-vet-phone-answering/) page shows what the call handling looks like in practice, and the [veterinary answering service](/blog/veterinary-answering-service/) page compares it with the traditional model.
