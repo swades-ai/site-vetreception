@@ -3,6 +3,7 @@ import site from "../site.config.json";
 interface Props { title: string; description: string; canonical: string; jsonld?: unknown[] }
 const { title, description, canonical, jsonld = [] } = Astro.props;
 const url = new URL(canonical, site.url).toString();
+const metaPixelId = (site as { metaPixelId?: string }).metaPixelId;
 ---
 <!doctype html>
 <html lang="en">
@@ -19,6 +20,11 @@ const url = new URL(canonical, site.url).toString();
     <meta name="twitter:card" content="summary" />
     <link rel="sitemap" href="/sitemap.xml" />
     {jsonld.map((j) => <script type="application/ld+json" set:html={JSON.stringify(j)} />)}
+    {metaPixelId && (
+      <script is:inline define:vars={{ metaPixelId }}>
+        {`!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',metaPixelId);fbq('track','PageView');`}
+      </script>
+    )}
     <style is:global>
       :root { --ink: #1a1a1a; --muted: #5b5b5b; --line: #e6e6e6; --accent: #2a78d6; --bg: #ffffff; }
       * { box-sizing: border-box; }
