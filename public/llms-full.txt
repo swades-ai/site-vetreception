@@ -49,6 +49,7 @@ VetReception answers every call a veterinary practice cannot get to — after ho
 - [Veterinary Client Communication: Calls, Triage, PIMS Booking](https://vetreception.swades.ai/blog/veterinary-client-communication/): How veterinary client communication works when every call is answered, triaged against the practice's own written emergency protocol, and booked into the PIMS.
 - [Veterinary Practice Benchmarks: Call Answering Data](https://vetreception.swades.ai/blog/benchmarks-for-veterinary-practices/): How to benchmark veterinary call answering: the four figures to pull from your own phone logs, triage fidelity against your protocol, and PIMS write-back tests.
 - [Veterinary Triage Protocol Phone: How Calls Get Sorted 24/7](https://vetreception.swades.ai/blog/veterinary-triage-protocol-phone/): A veterinary triage protocol phone answers every call, sorts it against the practice's own written emergency protocol, and books into the PIMS.
+- [VetReception Demo Paperwork: BAA and MNDA Case Study](https://vetreception.swades.ai/blog/how-teams-use-vetreception-one-new-page-for-everything-after-a-demo-with-docusea/): A case study of the post-demo paperwork loop: one page per practice, DocuSeal BAA and MNDA signing, and no second send. What to check before you sign.
 - [VetReception: What Happened at One Veterinary Practice](https://vetreception.swades.ai/blog/what-happened-at-one-of-our-veterinary-practices/): A walkthrough of how one small-animal practice routed after-hours calls to VetReception, triaged against its own protocol, and booked into its PIMS.
 - [Vetspire Integration: 24/7 Vet Call Answering and Booking](https://vetreception.swades.ai/blog/vetspire-integration/): How VetReception connects to Vetspire: calls answered 24/7, triaged against the practice's own written emergency protocol, and booked straight into the PIMS.
 
@@ -179,6 +180,11 @@ https://vetreception.swades.ai/blog/best-tools-for-veterinary-practices/
 
 The best software for veterinary practices is not one product. It is four layers that have to work together: the PIMS that holds the record, the phone layer that answers, the triage layer that decides urgency, and the scheduling layer that fills the book. Most practices running one to six veterinarians already own two of them and are missing the third.
 
+## Night Agent #1546: Score Scale Fix in VetReception
+https://vetreception.swades.ai/blog/night-agent-1546-codex-medium-performance-threshold-uses-the-wrong-score-scale-i/
+
+Night agent #1546 corrected a performance threshold that was comparing scores on the wrong scale. The threshold decided whether a call-handling run was treated as passing or failing, and it was reading a normalised score against a raw cut-off, so runs that should have passed were flagged and runs that should have failed were not. The fix aligns the threshold with the scale the score is actually produced on.
+
 ## PIMS Integration Phone System: What It Must Read and Write
 https://vetreception.swades.ai/blog/pims-integration-phone-system/
 
@@ -229,7 +235,7 @@ https://vetreception.swades.ai/the-terms-veterinary-practices-use/
 
 Most veterinary call answering products are sold with the same six words — answer, triage, book, integrate, summarise, escalate — and mean different things by each. Two vendors can both claim "triage" while one applies a generic urgency model and the other reads the practice's own written emergency protocol. Getting the definitions straight first is what makes a demo comparable, and it is what makes a quote comparable.
 
-## Night Agent #1546: Score Scale Fix in VetReception
-https://vetreception.swades.ai/blog/night-agent-1546-codex-medium-performance-threshold-uses-the-wrong-score-scale-i/
+## VetReception Demo Paperwork: BAA and MNDA Case Study
+https://vetreception.swades.ai/blog/how-teams-use-vetreception-one-new-page-for-everything-after-a-demo-with-docusea/
 
-Night agent #1546 corrected a performance threshold that was comparing scores on the wrong scale. The threshold decided whether a call-handling run was treated as passing or failing, and it was reading a normalised score against a raw cut-off, so runs that should have passed were flagged and runs that should have failed were not. The fix aligns the threshold with the scale the score is actually produced on.
+After a VetReception demo, the practice should not have to chase paperwork across three email threads. The post-demo page carries the BAA and the MNDA for that customer, so the same documents are never sent twice, and DocuSeal records the signature. This case study explains what that page contains, what the demo itself produces, and what a practice should check before signing anything.
