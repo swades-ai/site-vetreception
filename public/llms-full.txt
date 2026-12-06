@@ -39,6 +39,7 @@ VetReception answers every call a veterinary practice cannot get to — after ho
 - [Cornerstone Practice Management Phone: 24/7 Booking](https://vetreception.swades.ai/blog/cornerstone-practice-management-phone/): How a Cornerstone practice management phone setup works when calls are answered 24/7, triaged on your own protocol and booked straight into Cornerstone.
 - [Emergency Vet Call Triage: How Calls Get Sorted 24/7](https://vetreception.swades.ai/blog/emergency-vet-call-triage/): How emergency vet call triage works when the call arrives at 3am: protocol-based sorting, PIMS booking, and what the front desk gets instead of a voicemail.
 - [ezyVet Integration: 24/7 Vet Call Answering and Booking](https://vetreception.swades.ai/blog/ezyvet-integration/): How the ezyVet integration answers after-hours calls, triages against your written emergency protocol, and books appointments straight into ezyVet.
+- [Night Agent #1546: Score Scale Fix in VetReception](https://vetreception.swades.ai/blog/night-agent-1546-codex-medium-performance-threshold-uses-the-wrong-score-scale-i/): Night agent #1546 fixed a performance threshold that compared scores on the wrong scale. What changed, what it means for call triage, and what to check.
 - [PIMS Integration Phone System: What It Must Read and Write](https://vetreception.swades.ai/blog/pims-integration-phone-system/): A PIMS integration phone system answers calls and books into your practice software. What the connection must read and write, and how triage works.
 - [Prescription Refill Request Line: 24/7 Vet Call Handling](https://vetreception.swades.ai/blog/prescription-refill-request-line/): How a prescription refill request line works in a veterinary practice: who answers, what gets captured, where it lands, and what still needs a veterinarian.
 - [Shepherd Veterinary Software Integration: 24/7 Booking](https://vetreception.swades.ai/blog/shepherd-veterinary-software-integration/): How VetReception's Shepherd veterinary software integration answers every call, triages against your own protocol and writes the booking into Shepherd.
@@ -143,6 +144,11 @@ https://vetreception.swades.ai/help/vetreception-security-and-compliance-baa-fir
 
 A business associate agreement is the first document a veterinary practice signs with VetReception, before any call data moves and before any demo recording is shared. The workflow that shipped for this is deliberately narrow: lock access, send an upload link, remind on a schedule, allow Withdraw, and record a signed time and a sender label on every artifact. The point is that a practice never has to chase a document or wonder which version of it is current.
 
+## VetReception Compliance: SOC 2, HIPAA and ISO 27001
+https://vetreception.swades.ai/help/vetreception-security-and-compliance-compliance-soc-2-hipaa-iso-27001-assessment/
+
+This page answers the compliance questions a practice asks before it lets a call-answering system touch client records: which assessments are in scope, what the data access tiers are, and how vendor reduction works. It follows the steps a person gave a customer on a support call, and it states only what that person said. Where the assessment is still in progress, this page says so rather than implying a certificate exists.
+
 ## VetReception Demo Papers by Customer: BAA and MNDA Twice
 https://vetreception.swades.ai/help/vetreception-security-and-compliance-demo-papers-by-customer-never-send-the-baa/
 
@@ -223,7 +229,7 @@ https://vetreception.swades.ai/the-terms-veterinary-practices-use/
 
 Most veterinary call answering products are sold with the same six words — answer, triage, book, integrate, summarise, escalate — and mean different things by each. Two vendors can both claim "triage" while one applies a generic urgency model and the other reads the practice's own written emergency protocol. Getting the definitions straight first is what makes a demo comparable, and it is what makes a quote comparable.
 
-## VetReception Compliance: SOC 2, HIPAA and ISO 27001
-https://vetreception.swades.ai/help/vetreception-security-and-compliance-compliance-soc-2-hipaa-iso-27001-assessment/
+## Night Agent #1546: Score Scale Fix in VetReception
+https://vetreception.swades.ai/blog/night-agent-1546-codex-medium-performance-threshold-uses-the-wrong-score-scale-i/
 
-This page answers the compliance questions a practice asks before it lets a call-answering system touch client records: which assessments are in scope, what the data access tiers are, and how vendor reduction works. It follows the steps a person gave a customer on a support call, and it states only what that person said. Where the assessment is still in progress, this page says so rather than implying a certificate exists.
+Night agent #1546 corrected a performance threshold that was comparing scores on the wrong scale. The threshold decided whether a call-handling run was treated as passing or failing, and it was reading a normalised score against a raw cut-off, so runs that should have passed were flagged and runs that should have failed were not. The fix aligns the threshold with the scale the score is actually produced on.
