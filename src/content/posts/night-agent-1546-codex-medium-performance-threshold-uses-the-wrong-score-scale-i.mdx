@@ -1,0 +1,85 @@
+---
+title: "Night Agent #1546: Score Scale Fix in VetReception"
+description: "Night agent #1546 fixed a performance threshold that compared scores on the wrong scale. What changed, what it means for call triage, and what to check."
+pageType: "article"
+keyword: "night agent #1546: [codex medium] performance threshold uses the wrong score scale vetreception"
+schemaType: "Article"
+publishedAt: "2026-12-06"
+updatedAt: "2026-12-05"
+brand: "VetReception"
+faq:
+  - q: "Does this fix change how calls are answered or triaged?"
+    a: "No. The change is to an internal performance threshold, not to call handling. Calls are still answered, triaged against the practice's own written emergency protocol, and booked into the practice management system exactly as before. What changed is the scale the call-handling score is compared against when the system decides whether a run should be flagged for review. If you are already running VetReception, you do not need to do anything, and if you are evaluating it, nothing about the call experience is different as a result of this fix."
+  - q: "What is a call-handling score and why should a practice care about it?"
+    a: "It is the internal measure the system uses to decide which calls get flagged for a human to look at afterwards. A practice cares because that flagged queue is what a manager works through when checking quality. If the threshold is set against the wrong scale, the queue is wrong: calls that were handled correctly get flagged, and calls that needed attention do not. The score does not decide anything on the call itself — routing to a named person and the written summary to the front desk happen regardless — but it is the number a practice is shown when it asks how the agent is performing."
+  - q: "How do I know a threshold like this will not drift again without anyone noticing?"
+    a: "The honest answer is that you check. Ask what the score is measured against, ask who can see the threshold, and ask whether changes to it are published. This fix was published as a numbered change rather than applied silently, which is the behaviour worth looking for in any vendor. A threshold nobody can explain is one that will drift, because there is no way to tell a deliberate adjustment from a mistake. When you evaluate any answering service, the question of what its quality measure is measured against is a fair one to put in writing."
+  - q: "Does a measurement fix like this affect booking into our practice management system?"
+    a: "No. Booking is not thresholded — a booking is written into the PIMS whether or not the run that produced it is flagged for review. The systems written into include Avimark, Cornerstone, ezyVet, Shepherd and Vetspire, and the connection is configured during setup. The threshold sits behind the call as a quality check on the run as a whole. If you want detail on what the connection reads and writes, the PIMS integration phone system page covers it, and the setup section of this page covers what the practice supplies."
+  - q: "What does VetReception cost, and how is the price set?"
+    a: "Pricing is set per practice rather than published as a single figure, because what a practice needs depends on call volume and which systems it runs. The veterinary practices pricing page explains how the price is built. We do not quote a number on this page because the number depends on your setup, and a figure quoted without that context would be misleading. Where a competitor's pricing is not public, we say so rather than estimating it. If you want a figure for your practice, that comes from a conversation about your call volume and your PIMS."
+  - q: "What will the system not do?"
+    a: "It never gives clinical advice. Anything clinical is routed to a named person at the practice rather than handled by the agent. It does not replace your staff — the front desk still works the summaries and the practice still makes the clinical calls. It does not make clinical judgments. Triage follows the practice's own written emergency protocol, which means the practice has to have one and has to supply it; the agent does not invent urgency rules. If your protocol changes, the behaviour changes with it, which is the point of running triage on your document rather than a generic model."
+---
+
+<span data-studio-release="840710760ac885dd99f53194732419ce7a1b56c08fae654dde04ae6d9d554b5f" hidden></span>
+## What the fix actually was
+
+Night agent #1546 corrected a performance threshold that was comparing scores on the wrong scale. The threshold decided whether a call-handling run was treated as passing or failing, and it was reading a normalised score against a raw cut-off, so runs that should have passed were flagged and runs that should have failed were not. The fix aligns the threshold with the scale the score is actually produced on.
+
+This matters to a practice because the threshold is what decides whether a call is escalated for review. A threshold on the wrong scale does not change what the agent says on the phone, but it changes which calls get flagged afterwards, and that is the queue a practice manager works through.
+
+## Why a score threshold exists at all
+
+VetReception answers every call a veterinary practice cannot get to — after hours, during surgery, and at three in the morning. Each call produces a record: what the caller said, what the agent did, and whether the call was routed to a person. The threshold is the line that separates calls that need a human look from calls that do not.
+
+Set it too tight and the review queue fills with calls that were handled correctly, which is how a practice stops reading the queue. Set it too loose and the calls that genuinely needed a person slip past. The scale the score is computed on is therefore not a detail — it is the thing that makes the threshold mean anything.
+
+## What the night agent does, and what it does not
+
+The agent answers, triages against the practice's own written emergency protocol, and books into the practice management system. Triage is not a generic urgency model: it follows the written protocol the practice supplies, so a practice that treats a blocked cat as an immediate callback gets that behaviour rather than a default.
+
+It never gives clinical advice. Anything clinical is routed to a named person at the practice, and the front desk gets a written summary rather than a voicemail to work through. The score threshold sits behind all of that as a quality check, not as a decision-maker on the call itself.
+
+## Where the score scale touches the rest of the system
+
+A threshold on the wrong scale is a measurement bug, and measurement bugs are worth understanding because they are the ones that quietly change behaviour. If the review queue is wrong, the summaries the front desk reads are the same, but the practice's own sense of how the agent is performing is wrong.
+
+That is the reason this class of fix gets its own note. The call handling did not change. What changed is whether the practice can trust the number it is shown when it asks how the agent is doing.
+
+| What is measured | What the threshold decides | What the fix changed |
+| --- | --- | --- |
+| Call-handling score per run | Whether the run is flagged for review | The cut-off now matches the scale the score is produced on |
+| Routing to a named person | Whether the routing is treated as correct | No change to routing behaviour |
+| Written summary to the front desk | Nothing — summaries are produced regardless | No change to summary content |
+| Booking written into the PIMS | Nothing — booking is not thresholded | No change to booking |
+
+## What this means if you are comparing options
+
+If you are evaluating answering services, the useful question is not whether a vendor has a score threshold. It is whether the vendor can tell you what the threshold is measured against, and whether a change to it is published. A threshold nobody can explain is a threshold that will drift.
+
+VetReception publishes changes like this one because the alternative — a silent adjustment to what counts as a good call — is the kind of thing a practice only discovers when the review queue looks wrong. The [VetReception comparison](/compare-vetreception/) page sets out how the answering options differ, and the [after hours vet phone answering](/blog/after-hours-vet-phone-answering/) page covers what has to happen on a call for it to count as handled.
+
+## How this compares to the alternatives
+
+Traditional answering services pass messages. They do not triage against your protocol and they do not write into your practice management system, so there is no call-handling score to threshold in the first place. That is not a criticism of the model — it is a different model, and it is priced differently.
+
+Software that books appointments but does not answer the phone has the opposite gap: the booking is written into the PIMS, but the call that produced it was never handled. The [PIMS integration phone system](/blog/pims-integration-phone-system/) page covers what a connection has to read and write to be worth anything.
+
+Where a competitor's pricing is not public, it is not public, and this page does not guess at it. For our own pricing, see [veterinary practices pricing](/pricing-for-veterinary-practices/), which explains how the price is set rather than quoting a figure here.
+
+## What setup involves
+
+The practice supplies its written emergency protocol, which is what triage runs on. The practice management system connection is configured so that bookings are written into the system the practice already runs, whether that is Avimark, Cornerstone, ezyVet, Shepherd or Vetspire. The front desk is shown what the morning summary looks like before go-live, because that summary is what replaces the voicemail pile.
+
+Nothing in this fix changes setup. It is a correction to an internal measurement, and it applies to practices already running the service as well as new ones.
+
+## What to check before you commit
+
+Ask what the call-handling score is measured against and who can see it. Ask what happens to a call that fails the threshold — whether it is escalated to a person, and how quickly. Ask whether the practice can see the protocol the agent is triaging against, and whether changing that protocol changes behaviour on the next call.
+
+Those questions are answerable, and the answers are the difference between a service that reports on itself and one that just reports. The [security and compliance](/help/vetreception-security-and-compliance-baa-first-lock-access-and-upload-links-remi/) page covers the data-handling side of the same conversation.
+
+## The short version
+
+Night agent #1546 fixed a threshold that was comparing scores on the wrong scale. Call handling, triage against the practice's own written emergency protocol, booking written into the PIMS and the written summary to the front desk are all unchanged. What changed is that the number the practice is shown about its own call handling now means what it says.
