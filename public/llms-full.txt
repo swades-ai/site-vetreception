@@ -49,6 +49,7 @@ VetReception answers every call a veterinary practice cannot get to — after ho
 - [Veterinary Client Communication: Calls, Triage, PIMS Booking](https://vetreception.swades.ai/blog/veterinary-client-communication/): How veterinary client communication works when every call is answered, triaged against the practice's own written emergency protocol, and booked into the PIMS.
 - [Veterinary Practice Benchmarks: Call Answering Data](https://vetreception.swades.ai/blog/benchmarks-for-veterinary-practices/): How to benchmark veterinary call answering: the four figures to pull from your own phone logs, triage fidelity against your protocol, and PIMS write-back tests.
 - [Veterinary Triage Protocol Phone: How Calls Get Sorted 24/7](https://vetreception.swades.ai/blog/veterinary-triage-protocol-phone/): A veterinary triage protocol phone answers every call, sorts it against the practice's own written emergency protocol, and books into the PIMS.
+- [VetReception Demo Papers by Customer: BAA and MNDA Tracker](https://vetreception.swades.ai/blog/how-teams-use-vetreception-demo-papers-by-customer-never-send-the-baa-and-mnda-t/): How VetReception tracks demo paperwork per customer so a rep never sends the BAA and MNDA twice, plus how calls are answered, triaged and booked.
 - [VetReception Demo Paperwork: BAA and MNDA Case Study](https://vetreception.swades.ai/blog/how-teams-use-vetreception-one-new-page-for-everything-after-a-demo-with-docusea/): A case study of the post-demo paperwork loop: one page per practice, DocuSeal BAA and MNDA signing, and no second send. What to check before you sign.
 - [VetReception: What Happened at One Veterinary Practice](https://vetreception.swades.ai/blog/what-happened-at-one-of-our-veterinary-practices/): A walkthrough of how one small-animal practice routed after-hours calls to VetReception, triaged against its own protocol, and booked into its PIMS.
 - [Vetspire Integration: 24/7 Vet Call Answering and Booking](https://vetreception.swades.ai/blog/vetspire-integration/): How VetReception connects to Vetspire: calls answered 24/7, triaged against the practice's own written emergency protocol, and booked straight into the PIMS.
@@ -210,6 +211,11 @@ https://vetreception.swades.ai/blog/veterinary-triage-protocol-phone/
 
 A veterinary triage protocol phone answers every call a practice cannot get to, sorts it against the practice's own written emergency protocol, and writes the booking into the PIMS. The sorting rule is the practice's, not a generic urgency model, so the same symptom is handled the same way at 3am as it would be at 10am by the person who wrote the protocol.
 
+## VetReception Demo Paperwork: BAA and MNDA Case Study
+https://vetreception.swades.ai/blog/how-teams-use-vetreception-one-new-page-for-everything-after-a-demo-with-docusea/
+
+After a VetReception demo, the practice should not have to chase paperwork across three email threads. The post-demo page carries the BAA and the MNDA for that customer, so the same documents are never sent twice, and DocuSeal records the signature. This case study explains what that page contains, what the demo itself produces, and what a practice should check before signing anything.
+
 ## VetReception: What Happened at One Veterinary Practice
 https://vetreception.swades.ai/blog/what-happened-at-one-of-our-veterinary-practices/
 
@@ -235,7 +241,7 @@ https://vetreception.swades.ai/the-terms-veterinary-practices-use/
 
 Most veterinary call answering products are sold with the same six words — answer, triage, book, integrate, summarise, escalate — and mean different things by each. Two vendors can both claim "triage" while one applies a generic urgency model and the other reads the practice's own written emergency protocol. Getting the definitions straight first is what makes a demo comparable, and it is what makes a quote comparable.
 
-## VetReception Demo Paperwork: BAA and MNDA Case Study
-https://vetreception.swades.ai/blog/how-teams-use-vetreception-one-new-page-for-everything-after-a-demo-with-docusea/
+## VetReception Demo Papers by Customer: BAA and MNDA Tracker
+https://vetreception.swades.ai/blog/how-teams-use-vetreception-demo-papers-by-customer-never-send-the-baa-and-mnda-t/
 
-After a VetReception demo, the practice should not have to chase paperwork across three email threads. The post-demo page carries the BAA and the MNDA for that customer, so the same documents are never sent twice, and DocuSeal records the signature. This case study explains what that page contains, what the demo itself produces, and what a practice should check before signing anything.
+VetReception keeps demo paperwork attached to the customer record, so a rep opening a second demo for the same practice sees the BAA and MNDA already sent, signed and dated rather than sending them again. The same product answers every call a veterinary practice cannot get to, triages it against the practice's own written emergency protocol, and writes the booking into the PIMS.
