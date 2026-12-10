@@ -39,7 +39,6 @@ VetReception answers every call a veterinary practice cannot get to — after ho
 - [Cornerstone Practice Management Phone: 24/7 Booking](https://vetreception.swades.ai/blog/cornerstone-practice-management-phone/): How a Cornerstone practice management phone setup works when calls are answered 24/7, triaged on your own protocol and booked straight into Cornerstone.
 - [Emergency Vet Call Triage: How Calls Get Sorted 24/7](https://vetreception.swades.ai/blog/emergency-vet-call-triage/): How emergency vet call triage works when the call arrives at 3am: protocol-based sorting, PIMS booking, and what the front desk gets instead of a voicemail.
 - [ezyVet Integration: 24/7 Vet Call Answering and Booking](https://vetreception.swades.ai/blog/ezyvet-integration/): How the ezyVet integration answers after-hours calls, triages against your written emergency protocol, and books appointments straight into ezyVet.
-- [Night Agent #1546: Score Scale Fix in VetReception](https://vetreception.swades.ai/blog/night-agent-1546-codex-medium-performance-threshold-uses-the-wrong-score-scale-i/): Night agent #1546 fixed a performance threshold that compared scores on the wrong scale. What changed, what it means for call triage, and what to check.
 - [PIMS Integration Phone System: What It Must Read and Write](https://vetreception.swades.ai/blog/pims-integration-phone-system/): A PIMS integration phone system answers calls and books into your practice software. What the connection must read and write, and how triage works.
 - [Prescription Refill Request Line: 24/7 Vet Call Handling](https://vetreception.swades.ai/blog/prescription-refill-request-line/): How a prescription refill request line works in a veterinary practice: who answers, what gets captured, where it lands, and what still needs a veterinarian.
 - [Shepherd Veterinary Software Integration: 24/7 Booking](https://vetreception.swades.ai/blog/shepherd-veterinary-software-integration/): How VetReception's Shepherd veterinary software integration answers every call, triages against your own protocol and writes the booking into Shepherd.
@@ -49,9 +48,6 @@ VetReception answers every call a veterinary practice cannot get to — after ho
 - [Veterinary Client Communication: Calls, Triage, PIMS Booking](https://vetreception.swades.ai/blog/veterinary-client-communication/): How veterinary client communication works when every call is answered, triaged against the practice's own written emergency protocol, and booked into the PIMS.
 - [Veterinary Practice Benchmarks: Call Answering Data](https://vetreception.swades.ai/blog/benchmarks-for-veterinary-practices/): How to benchmark veterinary call answering: the four figures to pull from your own phone logs, triage fidelity against your protocol, and PIMS write-back tests.
 - [Veterinary Triage Protocol Phone: How Calls Get Sorted 24/7](https://vetreception.swades.ai/blog/veterinary-triage-protocol-phone/): A veterinary triage protocol phone answers every call, sorts it against the practice's own written emergency protocol, and books into the PIMS.
-- [VetReception Compliance Review: SOC 2, HIPAA, ISO 27001](https://vetreception.swades.ai/blog/how-teams-use-vetreception-compliance-soc-2-hipaa-iso-27001-assessment-vendor-re/): What a practice actually reviews before signing: BAA-first ordering, tiered data access, vendor reduction, and how triage and PIMS booking fit the review.
-- [VetReception Demo Papers by Customer: BAA and MNDA Tracker](https://vetreception.swades.ai/blog/how-teams-use-vetreception-demo-papers-by-customer-never-send-the-baa-and-mnda-t/): How VetReception tracks demo paperwork per customer so a rep never sends the BAA and MNDA twice, plus how calls are answered, triaged and booked.
-- [VetReception Demo Paperwork: BAA and MNDA Case Study](https://vetreception.swades.ai/blog/how-teams-use-vetreception-one-new-page-for-everything-after-a-demo-with-docusea/): A case study of the post-demo paperwork loop: one page per practice, DocuSeal BAA and MNDA signing, and no second send. What to check before you sign.
 - [VetReception: What Happened at One Veterinary Practice](https://vetreception.swades.ai/blog/what-happened-at-one-of-our-veterinary-practices/): A walkthrough of how one small-animal practice routed after-hours calls to VetReception, triaged against its own protocol, and booked into its PIMS.
 - [Vetspire Integration: 24/7 Vet Call Answering and Booking](https://vetreception.swades.ai/blog/vetspire-integration/): How VetReception connects to Vetspire: calls answered 24/7, triaged against the practice's own written emergency protocol, and booked straight into the PIMS.
 
@@ -183,7 +179,6 @@ https://vetreception.swades.ai/blog/best-tools-for-veterinary-practices/
 The best software for veterinary practices is not one product. It is four layers that have to work together: the PIMS that holds the record, the phone layer that answers, the triage layer that decides urgency, and the scheduling layer that fills the book. Most practices running one to six veterinarians already own two of them and are missing the third.
 
 ## Night Agent #1546: Score Scale Fix in VetReception
-https://vetreception.swades.ai/blog/night-agent-1546-codex-medium-performance-threshold-uses-the-wrong-score-scale-i/
 
 Night agent #1546 corrected a performance threshold that was comparing scores on the wrong scale. The threshold decided whether a call-handling run was treated as passing or failing, and it was reading a normalised score against a raw cut-off, so runs that should have passed were flagged and runs that should have failed were not. The fix aligns the threshold with the scale the score is actually produced on.
 
@@ -213,12 +208,10 @@ https://vetreception.swades.ai/blog/veterinary-triage-protocol-phone/
 A veterinary triage protocol phone answers every call a practice cannot get to, sorts it against the practice's own written emergency protocol, and writes the booking into the PIMS. The sorting rule is the practice's, not a generic urgency model, so the same symptom is handled the same way at 3am as it would be at 10am by the person who wrote the protocol.
 
 ## VetReception Demo Papers by Customer: BAA and MNDA Tracker
-https://vetreception.swades.ai/blog/how-teams-use-vetreception-demo-papers-by-customer-never-send-the-baa-and-mnda-t/
 
 VetReception keeps demo paperwork attached to the customer record, so a rep opening a second demo for the same practice sees the BAA and MNDA already sent, signed and dated rather than sending them again. The same product answers every call a veterinary practice cannot get to, triages it against the practice's own written emergency protocol, and writes the booking into the PIMS.
 
 ## VetReception Demo Paperwork: BAA and MNDA Case Study
-https://vetreception.swades.ai/blog/how-teams-use-vetreception-one-new-page-for-everything-after-a-demo-with-docusea/
 
 After a VetReception demo, the practice should not have to chase paperwork across three email threads. The post-demo page carries the BAA and the MNDA for that customer, so the same documents are never sent twice, and DocuSeal records the signature. This case study explains what that page contains, what the demo itself produces, and what a practice should check before signing anything.
 
@@ -248,6 +241,5 @@ https://vetreception.swades.ai/the-terms-veterinary-practices-use/
 Most veterinary call answering products are sold with the same six words — answer, triage, book, integrate, summarise, escalate — and mean different things by each. Two vendors can both claim "triage" while one applies a generic urgency model and the other reads the practice's own written emergency protocol. Getting the definitions straight first is what makes a demo comparable, and it is what makes a quote comparable.
 
 ## VetReception Compliance Review: SOC 2, HIPAA, ISO 27001
-https://vetreception.swades.ai/blog/how-teams-use-vetreception-compliance-soc-2-hipaa-iso-27001-assessment-vendor-re/
 
 A practice reviewing VetReception is not buying a certification badge; it is adding one vendor that touches client contact data and call content, so the review is about the BAA, the access model and retention. VetReception is built so a practice can put its phone line on a system that answers every call, triages it against the practice's own written emergency protocol, and books the appointment straight into the PIMS. The assessment detail lives on the [VetReception Compliance: SOC 2, HIPAA and ISO 27001](/help/vetreception-security-and-compliance-compliance-soc-2-hipaa-iso-27001-assessment/) page; this page is the buyer's version of that review.
