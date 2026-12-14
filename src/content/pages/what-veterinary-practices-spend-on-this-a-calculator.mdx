@@ -1,0 +1,84 @@
+---
+title: "Veterinary Call Cost Calculator: What Practices Spend"
+description: "Work out what unanswered veterinary calls cost your practice: the inputs, the formula in words, and worked examples you can run on your own numbers."
+pageType: "calculator"
+schemaType: "FAQPage"
+publishedAt: "2026-12-14"
+updatedAt: "2026-12-14"
+brand: "VetReception"
+faq:
+  - q: "How do I find out how many calls my practice actually misses?"
+    a: "Your phone system or VoIP provider keeps a call log, and most let you export a date range as a spreadsheet. Pick a normal week — not a holiday week and not the week you ran a promotion — and count calls that ended without a booking, a triage decision or a resolved question. If your log does not distinguish those, count calls that rang out, hit voicemail, or lasted under thirty seconds. That count is the input the whole calculation rests on, so it is worth an hour of someone's time rather than an estimate."
+  - q: "What should I use as the average value of a client visit?"
+    a: "Use your own average from your practice management software, not an industry figure. The calculation is about your practice, and a borrowed average makes the output describe someone else's clinic. If you want to be conservative, use the consultation fee alone and ignore anything normally sold alongside it, which gives you a floor rather than a best case. Whatever figure you choose, write it down next to the result so that when you re-run the calculation in six months you are comparing like with like."
+  - q: "Does the calculator tell me what an answering service would cost?"
+    a: "No, and it deliberately does not try. Most veterinary answering services do not publish per-call pricing, and the ones that do bundle it into plans that vary by call volume, hours covered and whether booking is included. Where a competitor's pricing is not public, we say so rather than guess at it. The calculator measures the size of the problem — revenue at risk and staff time — so that you can compare that figure against whatever quotes you collect from any provider, including us."
+  - q: "Why keep the revenue figure and the staff-time figure separate?"
+    a: "Because they respond to different fixes. Revenue at risk falls when calls get answered and booked; staff time falls when the front desk stops processing voicemails. A service that answers calls but leaves messages still moves the first figure and not the second. A service that books into your practice management software moves both. Keeping them apart lets you see which part of the problem you are actually buying a solution for, rather than collapsing everything into one number that hides the trade-off."
+  - q: "Is the annual figure a prediction of what my practice will gain?"
+    a: "No. It is an estimate of the size of the gap, built from inputs you supply, and it assumes every unanswered new-client call would have booked and attended at your average visit value. Some would not have. Treat it as an upper bound on the opportunity rather than a forecast, and treat the staff-time figure as the more reliable of the two, because minutes spent on voicemail are easier to count than appointments that never happened. Nothing here is a promise about outcomes at your practice."
+  - q: "What happens to a call that needs clinical judgement?"
+    a: "With VetReception, triage follows the practice's own written emergency protocol rather than a generic urgency model, and booking is written into the PIMS so the appointment lands in the schedule your team already uses. The AI never gives clinical advice; anything clinical is routed to a named person at the practice. That matters for the calculator because it means the calls that need a veterinarian still reach one — they are routed rather than resolved — so the revenue-at-risk figure is not reduced by a system making decisions it should not make."
+---
+
+<span data-studio-release="9cad412d7578e9a98b6e9aaf686f4becb8d8b9077d3e5131fabc1dce579cdfe6" hidden></span>
+## What this calculator works out
+
+The calculator estimates what the calls your practice cannot get to are worth, in two separate figures: revenue that never arrives because a caller who wanted an appointment did not get one, and the staff time spent chasing voicemail instead of working the front desk. It does not estimate what any answering service charges, because that depends on which service and which plan.
+
+Run it with your own numbers rather than ours. The output is only as good as the two inputs you control: how many calls go unanswered, and what an average client visit is worth to you.
+
+## The inputs you need
+
+Four inputs drive the whole calculation.
+
+- **Calls per week.** Total inbound calls to the practice line, including the ones that arrive after the front desk closes.
+- **Share unanswered.** The proportion of those calls that end without a person booking, triaging or resolving anything. Pull this from your phone system's call log rather than from memory.
+- **New-client share.** Of the unanswered calls, the proportion from someone who is not already a client. New callers are the ones most likely to ring the next practice on the list.
+- **Average visit value.** What a typical client visit is worth to the practice, including the consultation and whatever is normally sold alongside it.
+
+If you cannot measure the second input, the honest answer is that you do not know it yet. Most practices can get it from the call log in an afternoon.
+
+## The formula in words
+
+Multiply calls per week by the share unanswered to get the number of calls that go nowhere each week. Multiply that by the new-client share to get the calls from people who are not yet clients. Multiply that by the average visit value to get the weekly revenue at risk, then multiply by fifty-two for the annual figure.
+
+Staff time is calculated separately. Take the number of voicemails left per week, multiply by the average minutes spent listening, calling back and rebooking, and divide by sixty for hours. Multiply by fifty-two for the annual figure, then by your front desk's hourly cost if you want it in money.
+
+The two figures are added only if you want a single headline number. Keeping them apart is more useful, because they respond to different fixes.
+
+## A worked example
+
+Take a practice with 220 calls a week and 18% unanswered. That is roughly 40 calls a week that end without a booking or a resolution. If a quarter of those callers are new, 10 new-client calls a week go unanswered.
+
+Multiply those 10 calls by your own average visit value and you have the weekly revenue at risk; multiply by fifty-two for the year. The arithmetic is deliberately simple so you can substitute your own figures and see which input moves the result most.
+
+Now the staff side. If 25 voicemails a week each take four minutes to hear, return and rebook, that is 100 minutes, or about 1.7 hours a week — roughly 87 hours a year of front-desk time spent on messages rather than on the people standing in front of them.
+
+## What the calculator cannot tell you
+
+It cannot tell you how many of those callers rang another practice, because nobody measures that. It cannot tell you what an unanswered call costs in client trust, which is real but not arithmetic. And it cannot tell you what any answering service charges, because most do not publish per-call pricing and the ones that do bundle it into plans that vary by call volume and hours covered.
+
+What it can do is give you a defensible number for the size of the problem, so that a decision about how to answer the phone is made against a figure rather than a feeling.
+
+## Where VetReception fits
+
+VetReception answers every call a veterinary practice cannot get to — after hours, during surgery, and at three in the morning — triages it against the practice's own written emergency protocol rather than a generic script, books the appointment straight into the PIMS, and leaves the front desk a written summary instead of a voicemail to work through.
+
+That changes two of the calculator's inputs rather than one. Calls stop going unanswered, so the revenue-at-risk figure falls. Voicemails stop being left, so the staff-time figure falls too. Triage follows the practice's own written emergency protocol, and booking is written into the PIMS, so the appointment exists in the schedule your team already uses rather than in a message someone has to key in later.
+
+The AI never gives clinical advice; anything clinical is routed to a named person at the practice. If you want to see how the calls are handled end to end, [veterinary practices use VetReception](/how-veterinary-practices-use-it/) for exactly this, and the [after hours vet phone answering](/blog/after-hours-vet-phone-answering/) page covers the overnight case in detail.
+
+## Getting the inputs right
+
+The weakest input in most practices is the share unanswered, because the calls nobody answered are, by definition, the ones nobody remembers. Your phone system already logs them. Export a normal week — not your quietest and not your busiest — and count.
+
+The second weakest is average visit value. Use your own figure from your practice management software rather than an industry average, because the calculation is about your practice and a borrowed average makes the output someone else's.
+
+For the PIMS side, the [PIMS integration phone system](/blog/pims-integration-phone-system/) page sets out what a booking system has to read and write, and [veterinary practices pricing](/pricing-for-veterinary-practices/) explains how VetReception itself is priced without a per-call number to guess at.
+
+## Reading the result
+
+If the annual revenue-at-risk figure is small, the problem is small and a voicemail box may be adequate. If it is large relative to what you would pay to fix it, the decision is arithmetic rather than preference. The staff-time figure matters most for practices where the front desk is the bottleneck at exactly the hours the phone rings hardest.
+
+Neither figure is a promise about what will happen after any change. They are an estimate of the size of the gap, built from your numbers, and they are worth exactly as much as the inputs you put in.
